@@ -118,22 +118,33 @@ An image classification project using transfer learning with VGG16.
 ---
 
 ## 🌐 Connect With Me
+\<h2 align="center">🌐 Let's Connect & Collaborate\</h2>
 
-<div align="center">
+\<p align="center">   \<i>Have an idea, an AI project, or an opportunity? Let's connect and build something amazing together!\</i> \</p>
 
-<a href="https://github.com/shristigupta0107">
-<img src="https://img.shields.io/badge/GitHub-shristigupta0107-181717?style=for-the-badge&logo=github"/>
-</a>
+\<div align="center">
 
-<a href="https://linkedin.com/shristi-gupta-87a05330b">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+\<a href="[https://github.com/shristigupta0107](https://github.com/shristigupta0107)">   \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF](https://img.shields.io/badge/GitHub-Explore%20My%20Work-0D1117?style=for-the-badge\&logo=github\&logoColor=00D9FF)" /> \</a>
 
-<a href="mailto:Shristigupta010705@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
+\<a href="[https://linkedin.com/shristi-gupta-87a05330b](https://linkedin.com/shristi-gupta-87a05330b)">   \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> \</a>
 
-<br/><br/>
+\<a href="mailto\:Shristigupta010705\@gmail.com">   \<img src="[https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+
+\<br/>\<br/>
+
+### 💬 Open To
+
+`AI/ML Collaboration` · `Learning Together` · `Project Discussions` · `Career Opportunities`
+
+\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=shristigupta0107&style=for-the-badge&color=00D9FF&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=shristigupta0107\&style=for-the-badge\&color=00D9FF\&label=PROFILE+VISITORS)" />
+
+\</div>
+
+
+
+
 
 ### ✨ Learn | Build | Experiment | Repeat
 
