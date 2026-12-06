@@ -117,34 +117,24 @@ An image classification project using transfer learning with VGG16.
 
 ---
 
-## 🌐 Connect With Me
-\<h2 align="center">🌐 CONNECT WITH ME\</h2>
+---
 
-\<p align="center">   \<i>Let's connect, collaborate and build something amazing together! 🚀\</i> \</p>
+# 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/shristigupta0107](https://github.com/shristigupta0107)">     \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \&nbsp;   \<a href="[https://linkedin.com/shristi-gupta-87a05330b](https://linkedin.com/shristi-gupta-87a05330b)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \&nbsp;   \<a href="mailto\:Shristigupta010705\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+### Let's connect and build something amazing together! 🚀
 
-\<p align="center">   💡 Open to AI/ML Collaborations | Project Discussions | Career Opportunities \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Visit_My_Profile-181717?style=for-the-badge&logo=github)](https://github.com/shristigupta0107)
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=shristigupta0107&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=shristigupta0107\&style=for-the-badge\&color=00D9FF\&label=PROFILE+VIEWS)" />
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/shristi-gupta-87a05330b)
 
+[![Gmail](https://img.shields.io/badge/Gmail-Send_Me_Email-EA4335?style=for-the-badge&logo=gmail)](mailto:Shristigupta010705@gmail.com)
 
+### 💡 Open To
+`AI/ML Collaboration` | `Project Discussions` | `Career Opportunities`
 
-### 💬 Open To
+![Profile Views](https://komarev.com/ghpvc/?username=shristigupta0107&style=for-the-badge&color=00D9FF)
 
-`AI/ML Collaboration` · `Learning Together` · `Project Discussions` · `Career Opportunities`
-
-\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=shristigupta0107&style=for-the-badge&color=00D9FF&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=shristigupta0107\&style=for-the-badge\&color=00D9FF\&label=PROFILE+VISITORS)" />
-
-\</div>
-
-
-
-
+---
 
 ### ✨ Learn | Build | Experiment | Repeat
 
