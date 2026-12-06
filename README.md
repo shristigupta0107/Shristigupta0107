@@ -118,19 +118,19 @@ An image classification project using transfer learning with VGG16.
 ---
 
 ## 🌐 Connect With Me
-\<h2 align="center">🌐 Let's Connect & Collaborate\</h2>
+\<h2 align="center">🌐 CONNECT WITH ME\</h2>
 
-\<p align="center">   \<i>Have an idea, an AI project, or an opportunity? Let's connect and build something amazing together!\</i> \</p>
+\<p align="center">   \<i>Let's connect, collaborate and build something amazing together! 🚀\</i> \</p>
 
-\<div align="center">
+\<p align="center">   \<a href="[https://github.com/shristigupta0107](https://github.com/shristigupta0107)">     \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \&nbsp;   \<a href="[https://linkedin.com/shristi-gupta-87a05330b](https://linkedin.com/shristi-gupta-87a05330b)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \&nbsp;   \<a href="mailto\:Shristigupta010705\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
-\<a href="[https://github.com/shristigupta0107](https://github.com/shristigupta0107)">   \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF](https://img.shields.io/badge/GitHub-Explore%20My%20Work-0D1117?style=for-the-badge\&logo=github\&logoColor=00D9FF)" /> \</a>
+\<p align="center">   💡 Open to AI/ML Collaborations | Project Discussions | Career Opportunities \</p>
 
-\<a href="[https://linkedin.com/shristi-gupta-87a05330b](https://linkedin.com/shristi-gupta-87a05330b)">   \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> \</a>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=shristigupta0107&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=shristigupta0107\&style=for-the-badge\&color=00D9FF\&label=PROFILE+VIEWS)" />
+\</p>
 
-\<a href="mailto\:Shristigupta010705\@gmail.com">   \<img src="[https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
-\<br/>\<br/>
 
 ### 💬 Open To
 
