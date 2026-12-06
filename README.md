@@ -140,3 +140,18 @@ An image classification project using transfer learning with VGG16.
 <img src="https://komarev.com/ghpvc/?username=shristigupta0107&style=for-the-badge&color=00D9FF"/>
 
 </div>
+---
+
+## 💡 Developer Mindset
+
+<div align="center">
+
+### "Great things are built one experiment at a time."
+
+<br/>
+
+🚀 Keep Learning | 💻 Keep Building | 🌱 Keep Growing
+
+</div>
+
+---
