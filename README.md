@@ -104,11 +104,14 @@ An image classification project using transfer learning with VGG16.
 
 ---
 
-## 🐍 Contribution Graph
+## 👾 Pac-Man Arcade
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/shristigupta0107/shristigupta0107/output/pacman-contribution-graph-dark.svg" width="100%"/>
 
-<img src="https://raw.githubusercontent.com/shristigupta0107/shristigupta0107/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+## 🧱 Breakout Game
+
+<img src="https://raw.githubusercontent.com/shristigupta0107/shristigupta0107/output/breakout-contribution-graph-dark.svg" width="100%"/>
+
 
 </div>
 
