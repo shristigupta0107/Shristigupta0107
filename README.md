@@ -128,7 +128,7 @@ An image classification project using transfer learning with VGG16.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/shristi-gupta-87a05330b)
 
 [![Gmail](https://img.shields.io/badge/Gmail-Send_Me_Email-EA4335?style=for-the-badge&logo=gmail)](mailto:Shristigupta010705@gmail.com)
-<a href="https://shristigupta0107.github.io/shristi-portfolio/" target="_blank">🌐 My Portfolio</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shristigupta0107.github.io/shristi-portfolio/)
 
 ### 💡 Open To
 `AI/ML Collaboration` | `Project Discussions` | `Career Opportunities`
